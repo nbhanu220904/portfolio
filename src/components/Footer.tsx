@@ -9,7 +9,7 @@ const Footer = () => {
         <div className="max-w-4xl mx-auto space-y-8">
           <div className="flex flex-col md:flex-row items-center justify-between gap-6">
             <div className="text-center md:text-left">
-              <h3 className="text-2xl font-bold text-gradient mb-2">BDP</h3>
+              <h3 className="text-2xl font-bold text-gradient mb-2">N Bhanu Durga Prasad</h3>
               <p className="text-muted-foreground">
                 Full Stack Developer | Problem Solver
               </p>

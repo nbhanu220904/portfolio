@@ -1,73 +1,105 @@
-# Welcome to your Lovable project
+# 🌐 Bhanu Durga Prasad Nomula — Developer Portfolio
 
-## Project info
+A modern, responsive, and visually engaging **developer portfolio** built using **ReactJS** and **Tailwind CSS**, designed to showcase my skills, projects, and achievements as a **Full Stack Developer**.
 
-**URL**: https://lovable.dev/projects/c7b3dfa4-5c03-454f-9d4f-88ba0145ed86
+---
 
-## How can I edit this code?
+## 🚀 Features
 
-There are several ways of editing your application.
+- ⚡ **Responsive Design** – Seamless viewing experience across devices  
+- 🎨 **Modern UI** – Dark theme with neon blue and electric green accents  
+- 🧭 **Smooth Navigation** – Sticky navbar and scroll-to-top feature  
+- 💫 **Interactive Animations** – Powered by Framer Motion  
+- 🧠 **Project Showcases** – Live demos, GitHub links, and tech stacks  
+- 🧰 **Skill Highlights** – Animated skill badges and interactive hover effects  
+- 🌗 **Theme Toggle** – Optional dark/light mode  
+- 📜 **Resume Download** – Quick access to my professional CV  
 
-**Use Lovable**
+---
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/c7b3dfa4-5c03-454f-9d4f-88ba0145ed86) and start prompting.
+## 🧩 Tech Stack
 
-Changes made via Lovable will be committed automatically to this repo.
+| Category | Technologies |
+|-----------|---------------|
+| **Frontend** | ReactJS (Vite), Tailwind CSS, Framer Motion |
+| **Hosting** | Vercel |
+| **Design Tools** | Figma, Canva |
+| **Version Control** | Git & GitHub |
 
-**Use your preferred IDE**
+---
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+## 📁 Folder Structure
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+portfolio/
+├── public/
+│ └── assets/
+├── src/
+│ ├── components/
+│ │ ├── Hero.jsx
+│ │ ├── About.jsx
+│ │ ├── Projects.jsx
+│ │ ├── Skills.jsx
+│ │ ├── Achievements.jsx
+│ │ ├── Contact.jsx
+│ │ └── Footer.jsx
+│ ├── App.jsx
+│ ├── index.jsx
+│ └── styles/
+│ └── global.css
+├── package.json
+└── tailwind.config.js
 
-Follow these steps:
+yaml
+Copy code
 
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
+---
 
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
+## 💻 Installation & Setup
 
-# Step 3: Install the necessary dependencies.
-npm i
+1. **Clone the repository**
+   ```bash
+   git clone https://github.com/nbhanu220904/portfolio.git
+   cd portfolio
+Install dependencies
 
-# Step 4: Start the development server with auto-reloading and an instant preview.
+bash
+Copy code
+npm install
+Run the development server
+
+bash
+Copy code
 npm run dev
-```
+Build for production
 
-**Edit a file directly in GitHub**
+bash
+Copy code
+npm run build
+🧠 About Me
+👋 I’m Bhanu Durga Prasad Nomula, a passionate Full Stack Developer currently pursuing B.Tech in Information Technology at Vishnu Institute of Technology, Bhimavaram.
+I love creating fast, responsive, and user-focused web applications that solve real-world problems.
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
+🏗️ Featured Projects
+Project	Description	Tech Stack
+StackAI	All-in-one AI platform for content and image generation.	ReactJS, PostgreSQL
+Student Admin Dashboard	Dual dashboard system for students and admins.	MERN Stack
+VIT Complaints	Campus complaint management web app.	EJS, MongoDB
 
-**Use GitHub Codespaces**
+🏆 Achievements
+🥉 3rd Place — Pivot Hackathon 2024
 
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
+🥈 2nd Place — Poster Presentation
 
-## What technologies are used for this project?
+🧠 Organized a 24-Hour Coding Hackathon at Vishnu Institute of Technology
 
-This project is built with:
+📫 Contact
+📧 Email: n.bhanudurgaprasad2209@gmail.com
 
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
+💼 LinkedIn: linkedin.com/in/nomula-bhanu-durga-prasad
 
-## How can I deploy this project?
+🐙 GitHub: github.com/nbhanu220904
 
-Simply open [Lovable](https://lovable.dev/projects/c7b3dfa4-5c03-454f-9d4f-88ba0145ed86) and click on Share -> Publish.
+🌟 Acknowledgements
+Built with ❤️ using ReactJS and Tailwind CSS
+Deployed on Vercel
 
-## Can I connect a custom domain to my Lovable project?
-
-Yes, you can!
-
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
-
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)

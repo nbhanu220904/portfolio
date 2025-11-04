@@ -30,9 +30,9 @@ const Navbar = () => {
   };
 
   const handleDownloadResume = () => {
-    const link = document.createElement('a');
-    link.href = '/resume.pdf';
-    link.download = 'Bhanu_Durga_Prasad_Resume.pdf';
+    const link = document.createElement("a");
+    link.href = "/resume.pdf";
+    link.download = "Bhanu_Durga_Prasad_Resume.pdf";
     document.body.appendChild(link);
     link.click();
     document.body.removeChild(link);
@@ -41,7 +41,9 @@ const Navbar = () => {
   return (
     <nav
       className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
-        isScrolled ? "bg-background/90 backdrop-blur-md border-b border-border" : "bg-transparent"
+        isScrolled
+          ? "bg-background/90 backdrop-blur-md border-b border-border"
+          : "bg-transparent"
       }`}
     >
       <div className="container mx-auto px-4 py-4">
@@ -50,7 +52,7 @@ const Navbar = () => {
             href="#home"
             className="text-2xl font-bold text-gradient hover:scale-105 transition-transform"
           >
-            BDP
+            N Bhanu Durga Prasad
           </a>
 
           {/* Desktop Menu */}
@@ -65,7 +67,11 @@ const Navbar = () => {
                 <span className="absolute -bottom-1 left-0 w-0 h-0.5 bg-primary transition-all group-hover:w-full"></span>
               </button>
             ))}
-            <Button size="sm" className="glow-primary" onClick={handleDownloadResume}>
+            <Button
+              size="sm"
+              className="glow-primary"
+              onClick={handleDownloadResume}
+            >
               Download Resume
             </Button>
           </div>
@@ -91,7 +97,11 @@ const Navbar = () => {
                 {link.label}
               </button>
             ))}
-            <Button size="sm" className="w-full glow-primary" onClick={handleDownloadResume}>
+            <Button
+              size="sm"
+              className="w-full glow-primary"
+              onClick={handleDownloadResume}
+            >
               Download Resume
             </Button>
           </div>
