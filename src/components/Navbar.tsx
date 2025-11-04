@@ -29,6 +29,15 @@ const Navbar = () => {
     setIsMobileMenuOpen(false);
   };
 
+  const handleDownloadResume = () => {
+    const link = document.createElement('a');
+    link.href = '/resume.pdf';
+    link.download = 'Bhanu_Durga_Prasad_Resume.pdf';
+    document.body.appendChild(link);
+    link.click();
+    document.body.removeChild(link);
+  };
+
   return (
     <nav
       className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
@@ -56,7 +65,7 @@ const Navbar = () => {
                 <span className="absolute -bottom-1 left-0 w-0 h-0.5 bg-primary transition-all group-hover:w-full"></span>
               </button>
             ))}
-            <Button size="sm" className="glow-primary">
+            <Button size="sm" className="glow-primary" onClick={handleDownloadResume}>
               Download Resume
             </Button>
           </div>
@@ -82,7 +91,7 @@ const Navbar = () => {
                 {link.label}
               </button>
             ))}
-            <Button size="sm" className="w-full glow-primary">
+            <Button size="sm" className="w-full glow-primary" onClick={handleDownloadResume}>
               Download Resume
             </Button>
           </div>
