@@ -78,7 +78,7 @@ const Hero = () => {
               <Linkedin size={28} />
             </a>
             <a
-              href="mailto:n.bhanudurgaprasad2209@gmail.com"
+              href="n.bhanudurgaprasad2209@gmail.com"
               className="text-muted-foreground hover:text-primary transition-colors hover:scale-110 transform"
             >
               <Mail size={28} />
