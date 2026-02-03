@@ -62,7 +62,7 @@ const Hero = () => {
 
           <div className="flex gap-6 justify-center pt-8 animate-fade-in">
             <a
-              href="https://github.com/bhanu"
+              href="https://github.com/nbhanu220904/"
               target="_blank"
               rel="noopener noreferrer"
               className="text-muted-foreground hover:text-primary transition-colors hover:scale-110 transform"
@@ -70,7 +70,7 @@ const Hero = () => {
               <Github size={28} />
             </a>
             <a
-              href="https://linkedin.com/in/bhanu"
+              href="https://www.linkedin.com/in/nomula-bhanu-durga-prasad"
               target="_blank"
               rel="noopener noreferrer"
               className="text-muted-foreground hover:text-primary transition-colors hover:scale-110 transform"
@@ -78,7 +78,7 @@ const Hero = () => {
               <Linkedin size={28} />
             </a>
             <a
-              href="mailto:n.bhanudurgaprasad2209@gmail.com"
+              href="n.bhanudurgaprasad2209@gmail.com"
               className="text-muted-foreground hover:text-primary transition-colors hover:scale-110 transform"
             >
               <Mail size={28} />
